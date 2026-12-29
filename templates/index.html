@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Notes Application</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body id="main_body">
+    <nav id="main_nav">
+        <button type="button" id="new">New</button>
+        <button type="button" id="open">Open</button>
+        <button type="button" id="save">Save</button>
+        <button type="button" id="close">Close</button>
+        <input id="title" placeholder="File name" maxlength="60" aria-label="File name">
+        <span id="status" role="status"></span>
+    </nav>
+    <img src="{{ url_for('static', filename='logo1.png') }}" alt="Logo Image" class="bg-logo">
+    <textarea class="notes" aria-label="Note"></textarea>
+    <dialog id="list">
+        <ul></ul>
+        <form method="dialog"><button>Cancel</button></form>
+    </dialog>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
